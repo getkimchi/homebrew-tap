@@ -3,25 +3,25 @@
 class Kimchictl < Formula
   desc "CLI for kimchi remote workspaces"
   homepage "https://github.com/getkimchi/kimchictl"
-  version "0.0.28"
+  version "0.0.29"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/getkimchi/kimchictl/releases/download/0.0.28/kimchictl-darwin-arm64"
-      sha256 "aa5f9632c6b40f3fa09c4a464b4a32e86684ca069fef3a5f3fce4db7598a408b"
+      url "https://github.com/getkimchi/kimchictl/releases/download/0.0.29/kimchictl-darwin-arm64"
+      sha256 "ea6e3d7feaeeda092ca4601e7648a888dd083e77c7a84742e5a1d2c5b4178f3b"
     else
-      url "https://github.com/getkimchi/kimchictl/releases/download/0.0.28/kimchictl-darwin-x64"
-      sha256 "625b3fcfa54d2683d8424bf88935988012bee5ef2e7b78043c708b091c8bf321"
+      url "https://github.com/getkimchi/kimchictl/releases/download/0.0.29/kimchictl-darwin-x64"
+      sha256 "f5128ba506d68f5085fa0d496b1eb0a80603d7046e7b92e86fc1a5abed375129"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/getkimchi/kimchictl/releases/download/0.0.28/kimchictl-linux-arm64"
-      sha256 "051ffec03a1c71ab2085e146916c06796b17697bb0ba01d3bf1e2f82d7a1b123"
+      url "https://github.com/getkimchi/kimchictl/releases/download/0.0.29/kimchictl-linux-arm64"
+      sha256 "e28d882d0fa11fd9ecf39e9741c49743c641bf2ab03c6b2b99f7bb1a382ab98e"
     else
-      url "https://github.com/getkimchi/kimchictl/releases/download/0.0.28/kimchictl-linux-x64"
-      sha256 "90d41fda526a6b84bd429aa082f855f4187215e6eaf25bda12fec6d8d93970f3"
+      url "https://github.com/getkimchi/kimchictl/releases/download/0.0.29/kimchictl-linux-x64"
+      sha256 "08dc5fae4af5516abee31314a0f3e2d73494c591fc6109477506616fc9d87ca6"
     end
   end
 
