@@ -4,21 +4,21 @@
 class Kimchi < Formula
   desc "A coding agent CLI powered by Cast AI"
   homepage "https://github.com/castai/kimchi"
-  version "1.65.0"
+  version "1.66.0"
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arm?
     url "https://github.com/castai/kimchi/releases/download/v#{version}/kimchi_darwin_arm64.tar.gz"
-    sha256 "5dd5f600602efa3a615c5702e69827e89bebf0d28d5219f816e32caf78a3a3d3"
+    sha256 "283d356a7eca88a5fe4db8f809bfccdcacfe22b3d590b84511854d085c526876"
   elsif OS.mac? && Hardware::CPU.intel?
     url "https://github.com/castai/kimchi/releases/download/v#{version}/kimchi_darwin_amd64.tar.gz"
-    sha256 "978683090682fc978c740ee0a2c185754ed363b599d72a62474837e2171a0a75"
+    sha256 "554665aa9dcefcf2d3db4d2653cf1287a72b1fe702b7c2ac2f9ac342abef681e"
   elsif OS.linux? && Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
     url "https://github.com/castai/kimchi/releases/download/v#{version}/kimchi_linux_arm64.tar.gz"
-    sha256 "13f35c1e9c2b6eb10ed8a4d95ef627524f9688d1ae0980f660941c6a6e5657ac"
+    sha256 "524b4ba0f4785b4a1ee5611f9ee5ee9d931e03ab3fa2c27583c7481f3acacd9a"
   elsif OS.linux? && Hardware::CPU.intel?
     url "https://github.com/castai/kimchi/releases/download/v#{version}/kimchi_linux_amd64.tar.gz"
-    sha256 "f13bce3792baadb5639f47a756f19a8ca4dd06c545fb69699bc7e1a39412730b"
+    sha256 "b67d95cb073dd7515e1f46f87344e2c042bee2c0f774919bfb5fff647b299da9"
   end
 
   def install
